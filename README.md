@@ -1,5 +1,15 @@
-<h1 align="center">Hi 👋, I'm Dylan</h1>
-<h3 align="center">I'm an aspiring Computer Science student </h3>
+# Hi 👋, I'm Dylan
 
-# 💫About Me :
-Hello, I am Dylan and currently a computer science student. My interest in programming and the digital world has motivated me to pursue a degree in computer science to further deepen my knowledge and connect with like-minded individuals. Besides my studies, I spend a lot of time working on my homelab and personal projects. I am particularly interested in software development, embedded systems, and artificial intelligence.
+### Computer Science Student | Technical Systems
+
+I'm a Computer Science student specializing in Technical Systems, with a passion for programming, technology, and building practical projects.
+
+Outside of my studies, I work on personal software projects and my own homelab, where I explore different technologies and gain hands-on experience.
+
+My interests include:
+- 💻 Software Development
+- 🖥️ Linux, Homelab & IT Infrastructure
+- 🔌 Embedded Systems
+- 🤖 Artificial Intelligence
+
+I'm always looking to learn new technologies, improve my skills, and turn ideas into working projects.
